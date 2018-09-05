@@ -1,5 +1,34 @@
 # Install prerequisites
-1. Install PostgreSQL version 9.4 or higher with PostGIS (for Windows, see https://postgis.net/windows_downloads/).
+##Windows
+Install PostgreSQL version 9.6 or higher. PostgreSQL distributions can be downloaded from [here](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
+Install PostGIS for PostgreSQL 9.6, version 2.3 or higher. PostGIS distributions can be downloaded from [here](http://download.osgeo.org/postgis/windows/pg96/).
+##Linux (CentOS)
+### Update the RPM package
+```
+rpm -ivh https://yum.postgresql.org/9.6/redhat/rhel-7.3-x86_64/pgdg-centos96-9.6-3.noarch.rpm
+```
+### Update packages
+```
+yum update
+```
+### Install Postgres
+```
+yum install postgresql96 postgresql96-server postgresql96-libs postgresql96-contrib postgresql96-devel
+```
+### Initialize the DB
+```
+/usr/pgsql-9.6/bin/postgresql96-setup initdb
+```
+### Start the Postgres service
+```
+systemctl enable postgresql-9.6.service
+systemctl start postgresql-9.6.service 
+```
+### Install PostGis
+```
+yum install postgis2_96
+```
+
 2. Install Docker (for Windows, see https://docs.docker.com/docker-for-windows/install/).
 
 # Build from sources:
