@@ -6,3 +6,4 @@ In terms of use, the TAO platform provides a mean for orchestration of heterogen
 * Execution of workflows,
 * Retrieval / visualization of the results.
 To have a simple view of the TAO platform, the platform model is split among four main macro-components. Such a macro-component is a logical collection of components with related functions. It has no direct relationship to the software implementation.
+![Overview]([[/images/overview.png]])
