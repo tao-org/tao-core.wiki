@@ -20,7 +20,7 @@ sudo yum install postgresql96 postgresql96-server postgresql96-libs postgresql96
 ```
 sudo /usr/pgsql-9.6/bin/postgresql96-setup initdb
 ```
-Check content of pg_hda.cofg [/var/lib/pgsql/9.6/data/pg_hba.conf] for:
+Check content of pg_hda.conf [/var/lib/pgsql/9.6/data/pg_hba.conf] for:
 ```
 " host    all             all             all                 md5 "
 ```
