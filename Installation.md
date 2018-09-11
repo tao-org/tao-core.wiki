@@ -22,7 +22,7 @@ sudo /usr/pgsql-9.6/bin/postgresql96-setup initdb
 ```
 Check content of pg_hda.conf [/var/lib/pgsql/9.6/data/pg_hba.conf] for:
 ```
-" host    all             all             all                 md5 "
+host    all             all             all                 md5
 ```
 if not exist, add it.
 
