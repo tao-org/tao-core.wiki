@@ -54,6 +54,14 @@ git clone https://github.com/tao-org/tao-plugins.git
 git clone https://github.com/tao-org/tao-services.git
 git clone https://github.com/tao-org/tao-web-ui.git
 ```
+  3.1. prepare DB:
+```
+   go to: 
+      "tao-core/tao-persistence/src/main/resources/tao-before-compile/"
+   and run:
+      ./prepare_tao_role.sh -u tao_DB_install_role -p tao_DB_install_role_password -f -d
+```
+
 4. Build the projects:
 ```
 cd tao-core
